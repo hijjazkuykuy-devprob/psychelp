@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #1e1e2f; /* Darker text for light theme */
+  background: #fdfdfd; /* Off-white background */
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  /* Minimal solid background or very subtle gradient instead of the dark image */
+  background: linear-gradient(180deg, #fdfdfd 0%, #f4f0fa 100%);
+}
+
+button { cursor: pointer; font-family: 'Plus Jakarta Sans', sans-serif; border: none; }
