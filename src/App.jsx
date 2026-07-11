@@ -606,7 +606,7 @@ function LandingScreen({ onStartQuiz, onStartChat, onLoginClick, onOpenGames, cu
     <div className="landing-screen">
       <nav className="landing-nav">
         <div className="nav-logo" onClick={() => setCurrentTab('home')} style={{cursor: 'pointer'}}>
-          <img src="/logo.png" alt="PsycHelp Logo" />
+          <img src={`${import.meta.env.BASE_URL}logo.png`} alt="PsycHelp Logo" />
           <span>PsycHelp</span>
         </div>
         <ul className="nav-links">
